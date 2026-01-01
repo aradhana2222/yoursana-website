@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-babyPink: #F6DCE4;
+  --color-rosePink: #D48CA3;
+  --color-softWhite: #FFF7FA;
+  --color-deepBlack: #0E0E0E;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-babyPink);
+  color: var(--color-deepBlack);
+}
