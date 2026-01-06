@@ -20,7 +20,6 @@ const products: Product[] = [
   {
     name: "Cropped Bow Top",
     desc: "Cute meets fit · Bow accent · Perfect for flex & chill",
-    price: "400rs",
     options: [
       {
         color: "black",
@@ -37,7 +36,6 @@ const products: Product[] = [
   {
     name: "Cropped Cat Top",
     desc: "Purrfectly cropped · Fun kitty design · Vibe up your workout",
-    price: "400rs",
     options: [
       {
         color: "black",
@@ -54,7 +52,6 @@ const products: Product[] = [
   {
     name: "Flow Jersey Top",
     desc: "Soft jersey vibes · Moves with you · Gym-to-street ready",
-    price: "300rs",
     options: [
       {
         color: "#FFB6C1",
@@ -67,7 +64,6 @@ const products: Product[] = [
    {
     name: "Flow Jersey Top",
     desc: "Soft jersey vibes · Moves with you · Gym-to-street ready",
-    price: "300rs",
     options: [
       {
         color: "black",
